@@ -1,6 +1,6 @@
 <a href="https://github.com/imzairaz">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imzairaz/imzairaz/master/dark_mode.svg?v=eec433f3b3c9">
-    <img alt="Zairaz’s GitHub profile — full-stack developer, skills, contact details, and GitHub stats" src="https://raw.githubusercontent.com/imzairaz/imzairaz/master/light_mode.svg?v=eec433f3b3c9" width="985">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imzairaz/imzairaz/master/dark_mode.svg?v=af2e2ce0f8f3">
+    <img alt="Zairaz’s GitHub profile — full-stack developer, skills, contact details, and GitHub stats" src="https://raw.githubusercontent.com/imzairaz/imzairaz/master/light_mode.svg?v=af2e2ce0f8f3" width="985">
   </picture>
 </a>
